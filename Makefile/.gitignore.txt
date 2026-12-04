@@ -1,0 +1,21 @@
+# Compiled object files
+*.o
+
+# Compiled binaries
+*.elf
+*.bin
+
+# Debug and linker files
+*.map
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Build directories
+build/
+dist/
+
+# Editor files
+.vscode/
