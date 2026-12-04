@@ -1,12 +1,16 @@
-LimpOS
+LimpKERN
 
-LimpOS is a small experimental project developed by a single person with basic programming and computer science knowledge.
+LimpKERN is a small experimental project developed by a single person with basic programming and computer science knowledge.
 
 This project is primarily a learning experience, focused on understanding low-level programming, x86_64 architecture, bootstrapping and the early stages of kernel development.
 
+## Screenshot
+
+![LimpKERN running](screenshots/scrL.png)
+
 About
 
-LimpOS currently consists of:
+LimpKERN currently consists of:
 
 * A small custom bootloader.
 * A minimal kernel written in C.
@@ -17,7 +21,7 @@ The main goal is to boot the machine in Real Mode, perform the necessary process
 
 Current Limitations
 
-LimpOS is still extremely minimal and does not currently implement:
+LimpKERN is still extremely minimal and does not currently implement:
 
 * IDT (Interrupt Descriptor Table).
 * ISR (Interrupt Service Routines).
