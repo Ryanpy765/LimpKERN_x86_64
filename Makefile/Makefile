@@ -2,7 +2,7 @@
 
 NASM = nasm
 
-CROSS = /c/Users/ryanp/Desktop/x86_64cross/bin/x86_64-elf-
+CROSS ?= x86_64-elf-
 
 CC      = $(CROSS)gcc
 LD      = $(CROSS)ld
