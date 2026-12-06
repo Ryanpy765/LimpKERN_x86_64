@@ -12,7 +12,7 @@ This project is primarily a learning experience, focused on understanding low-le
 
 ![LimpKERN GDB debugging](screenshots/GDB_debugging.png)
 
-About
+### About
 
 LimpKERN currently consists of:
 
@@ -23,7 +23,7 @@ LimpKERN currently consists of:
 
 The main goal is to boot the machine in Real Mode, perform the necessary processor initialization and eventually transfer execution to a minimal C kernel running in 64-bit mode.
 
-Current Limitations
+### Current Limitations
 
 LimpKERN is still extremely minimal and does not currently implement:
 
@@ -34,7 +34,7 @@ LimpKERN is still extremely minimal and does not currently implement:
 * A complete interrupt handling system.
 * Advanced kernel features.
 
-Technologies
+### Technologies
 
 * NASM
 * C
@@ -42,7 +42,7 @@ Technologies
 * x86_64 architecture
 * GCC Cross-Compiler
 
-Purpose
+### Purpose
 
 This is not a production-ready operating system. It is a personal learning project created to explore how a computer starts executing code and how a minimal kernel can be initialized.
 
