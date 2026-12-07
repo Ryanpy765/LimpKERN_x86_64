@@ -68,9 +68,9 @@ print_erro:
 
 boot_drive db 0
 
-mensagem      db "loading kernel...", 13, 10, 0
+mensagem      db "[]loading kernel...", 13, 10, 0
 
-mensagem_erro db " ERRO_AO_LER_DISCO!", 13, 10, 0
+mensagem_erro db "[!!]ERRO_AO_LER_DISCO!", 13, 10, 0
 
  align 4
 dap:
