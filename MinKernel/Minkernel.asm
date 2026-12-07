@@ -99,7 +99,7 @@
     mov ah, 0x0E
     int 0x10
     jmp PRINT_MSG_LOAD_32BIT
-    MSG_LOAD_32BIT db 'loading protect_mode 0x08', 13, 10, 0
+    MSG_LOAD_32BIT db 'protect mode loaded.', 13, 10, 0
     
     cont_32bit:
     
