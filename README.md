@@ -8,9 +8,9 @@ This project is primarily a learning experience, focused on understanding low-le
 
 ### Kernel boot in QEMU and GDB debugging
 
-![LimpKERN running](screenshots/scrL.png)
+![LimpKERN running](screenshots/running.png)
 
-![LimpKERN GDB debugging](screenshots/GDB_debugging.png)
+![LimpKERN GDB debugging](screenshots/gdb_debug.png)
 
 ### About
 
