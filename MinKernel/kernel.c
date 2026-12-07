@@ -9,7 +9,7 @@ void kernel_main(void)
     volatile unsigned short *vga =
         (volatile unsigned short *)0xB8000;
 
-    const char *msg = "Codigo em C carregado. ";
+    const char *msg = "LimpKERN x86_64 ";
 
     for (int i = 0; msg[i] != '\0'; i++)
     {
