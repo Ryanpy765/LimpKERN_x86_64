@@ -20,7 +20,7 @@
     jmp print_MSG_LOAD_KERNEL
     
     
-    MSG_LOAD_KERNEL db 'Assembly code loaded.', 13, 10, 0
+    MSG_LOAD_KERNEL db '[]assembly code loaded.', 13, 10, 0
     
     CONT_MSG_LOAD_GDT:
     ;Bios
@@ -36,7 +36,7 @@
     
     jmp PRINT_MSG_LOAD_GDT    
     
-    MSG_GDT_LOAD db 'loading GDT... ', 13, 10, 0
+    MSG_GDT_LOAD db '[]loading GDT... ', 13, 10, 0
     jumpckern:
     
     jmp inicio_kernelASM ;Pular a GDT
@@ -99,7 +99,7 @@
     mov ah, 0x0E
     int 0x10
     jmp PRINT_MSG_LOAD_32BIT
-    MSG_LOAD_32BIT db 'protect mode loaded.', 13, 10, 0
+    MSG_LOAD_32BIT db '[]protect mode loaded.', 13, 10, 0
     
     cont_32bit:
     
