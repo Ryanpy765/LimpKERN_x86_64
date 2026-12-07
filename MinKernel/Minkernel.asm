@@ -20,7 +20,7 @@
     jmp print_MSG_LOAD_KERNEL
     
     
-    MSG_LOAD_KERNEL db 'LimpKERN 1.0.0 x86_64', 13, 10, 0
+    MSG_LOAD_KERNEL db 'Assembly code loaded.', 13, 10, 0
     
     CONT_MSG_LOAD_GDT:
     ;Bios
@@ -62,7 +62,7 @@
     db 11001111b
     db 0
     
-    ;Data 64 bit 0x18
+    ; 0x18
     dw 0xFFFF
     dw 0
     db 0
