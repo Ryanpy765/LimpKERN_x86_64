@@ -29,7 +29,8 @@ MAX_KERNEL_SIZE = 32768
 
 all: LimpKERN.img
 
-
+GDT.o: GDT.asm
+	$(NASM) -f elf64 GDT.asm -o GDT.o
 
 boot.bin: Minboot.asm
 	$(NASM) -f bin Minboot.asm -o boot.bin
@@ -49,11 +50,11 @@ kernel_c.o: kernel.c cpu.h
 	$(CC) $(CFLAGS) -c kernel.c -o kernel_c.o
 
 
-kernel.elf: kernel.o entry.o kernel_c.o linker.ld
+kernel.elf: kernel.o entry.o kernel_c.o GDT.o linker.ld
 	$(LD) -m elf_x86_64 -nostdlib \
 	-T linker.ld \
 	-o kernel.elf \
-	kernel.o entry.o kernel_c.o
+	kernel.o entry.o kernel_c.o GDT.o
 
 
 kernel.bin: kernel.elf
@@ -80,4 +81,4 @@ LimpKERN.img: boot.bin kernel.bin
 
 clean:
 	rm -f boot.bin kernel.o entry.o kernel_c.o \
-	kernel.elf kernel.bin LimpKERN.img
+	kernel.elf kernel.bin GDT.o LimpKERN.img
